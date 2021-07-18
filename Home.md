@@ -22,12 +22,12 @@ Feel free to ask doubts, if any.
 ### 2. What is the format of submission?
 
 Make your submissions in your branch and not in main.<br> 
-For Track 1 : Your submissions should ideally contain 3 folders, 2 of them containing the 2 Coursera course's programming assignments and the third containing the final assignment which we will assign.<br>
-For Track 2 : Your submissions should have only a single folder that contains the solution for the final assignment we allot you mostly in the fourth week or earlier based on your progress.<br>  
+For <b>Track 1 : </b>Your submissions should ideally contain 3 folders, 2 of them containing the 2 Coursera course's programming assignments and the third containing the final assignment which we will assign.<br>
+For <b>Track 2 : </b>Your submissions should have only a single folder that contains the solution for the final assignment we allot you mostly in the fourth week or earlier based on your progress.<br>  
 
 ### 3. I've finished the submissions before time, Now what?
 
-There's always so much more to do with the topics given in this project. Try to go deeper with the concepts or try practicing the stuff you've learnt by making small projects. Ask your mentors to give you extra work if you can't think of anything. We'll make sure you're occupied.
+There's always so much more to do with the topics given in this project. Try to go deeper with the concepts or try practicing the stuff you've learnt by making small projects. Message on the group to Seniors to give you extra work if you can't think of anything. We'll make sure you're occupied.
 
 ### 4. What is the list of things I'll need while doing the project?
 
@@ -45,4 +45,4 @@ Don't worry if you don't know what these things are till now. You'll get detaile
 ### 5. I've never done ML before, can I still do this project?
 
 YES.
-Don't worry, we have a separate track for those of you who are doing ML for the first time.
+Don't worry, we have a separate track for those of you who are doing ML for the first time, ie Track 2.
