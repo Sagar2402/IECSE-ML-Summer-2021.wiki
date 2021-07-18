@@ -1,0 +1,38 @@
+# IECSE Machine Learning Summer Project 2021
+
+Welcome to the IECSE Machine Learning Summer Project 2021! This is a great chance at trying your hand at the current hottest field in tech. This summer project will get you started with the core basics of Deep Learning and related skills which then can be built upon to learn advanced concepts.
+
+This is quite an intense summer project and will require dedication and hard work. Don't be dishearted if you don't understand a topic. You can always communicate in the discord channel or just post the doubt on the ML Summer Project group. Make sure you look up on the internet for the resources while coding and learning new DL concepts. This will not only make your concepts stronger but also help later on as most of the skills you'll be acquiring in the coming years, will be self-taught.
+
+
+Best of luck!
+
+_IECSE ML Team_
+
+## FAQ
+
+### 1. How does this project work?
+
+The project is divided into 4 weeks of content. The last week will have two projects that you need to submit. The first three weeks contains 2 courses that you need to complete on Coursera and submit its code submission in your branch. Feel free to ask doubts, if any. 
+
+### 2. I've finished the week before time, Now what?
+
+There's always so much more to do with the topics given in this project. Try to go deeper with the concepts or try practicing the stuff you've learnt by making small projects. Ask your mentors to give you extra work if you can't think of anything. We'll make sure you're occupied.
+
+### 3. What is the list of things I'll need while doing the project?
+
+A computer is a good start.
+Apart from that, a detailed list of software pre-requistises will be given at the start of each tutorial as the weeks progress. A basic list of things that you will need is -
+
+Python
+Numpy
+Matplotlib
+Pandas
+Github accounts
+Computer/ Laptop with atleast 4GB RAM (Recommended)
+Don't worry if you don't know what these things are till now. You'll get detailed instructions before the start of each tutorial and will get instructions on how to install them.
+
+### 4. I've never done ML before, can I still do this project?
+
+YES.
+Don't worry, we have a separate track for those of you who are doing ML for the first time.
