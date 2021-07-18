@@ -14,8 +14,8 @@ _IECSE ML Team_
 ### 1. How does this project work?
 
 The project is divided into 3 parts as 4 weeks of content. We have 2 tracks one for those who have done Winter bootcamp (Track 1) and one for those who are starting off with ML (Track 2). <br>
-For Track1 first 3 weeks will be 3 courses that they need to complete.<br>
-For Track2 first 3 weeks contains 2 courses that you need to complete on Coursera and submit its code submission in your branch. <br>
+For <b>Track 1 : </b>first 3 weeks will be 3 courses that they need to complete.<br>
+For <b>Track 2 : </b> first 3 weeks contains 2 courses that you need to complete on Coursera and submit its code submission in your branch. <br>
 For both the tracks the last week will have two projects that you need to submit. The first three weeks <br>
 Feel free to ask doubts, if any. 
 
