@@ -13,11 +13,17 @@ _IECSE ML Team_
 
 ### 1. How does this project work?
 
-The project is divided into 4 weeks of content. The last week will have two projects that you need to submit. The first three weeks contains 2 courses that you need to complete on Coursera and submit its code submission in your branch. Feel free to ask doubts, if any. 
+The project is divided into 3 parts as 4 weeks of content. We have 2 tracks one for those who have done Winter bootcamp (Track 1) and one for those who are starting off with ML (Track 2). <br>
+For Track1 first 3 weeks will be 3 courses that they need to complete.<br>
+For Track2 first 3 weeks contains 2 courses that you need to complete on Coursera and submit its code submission in your branch. <br>
+For both the tracks the last week will have two projects that you need to submit. The first three weeks <br>
+Feel free to ask doubts, if any. 
 
 ### 2. What is the format of submission?
 
-Make your submissions in your branch and not in main. Your submissions should ideally contain 3 folders, 2 of them containing the 2 Coursera course's programming assignments and the third containing the final assignment which we will assign.
+Make your submissions in your branch and not in main.<br> 
+For Track 1 : Your submissions should ideally contain 3 folders, 2 of them containing the 2 Coursera course's programming assignments and the third containing the final assignment which we will assign.<br>
+For Track 2 : Your submissions should have only a single folder that contains the solution for the final assignment we allot you mostly in the fourth week or earlier based on your progress.<br>  
 
 ### 3. I've finished the submissions before time, Now what?
 
